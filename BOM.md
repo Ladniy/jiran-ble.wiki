@@ -1,3 +1,5 @@
+### BOM
+
 | Name            | Value       | Package           | Qty  | LCSC #   | Inventory |
 | :-------------- | ----------: | :---------------- | ---: | :------- |:--------- |
 | Holyiot*        | 18010       | SMD               | 2    | -------- | --------- |
@@ -16,8 +18,8 @@
 | Resistor        | 5.1k        | 0402              | 4    | C25905   | Basic     |
 | Resistor        | 10k         | 0402              | 2    | C17168   | Basic     |
 | Resistor        | 100k        | 0402              | 2    | C25741   | Basic     |
-| Resistor        | 820k        | 0402              | 2    | C67558   | Extended  |
-| Resistor        | 2M          | 0402              | 2    | C22976   | Basic     |
+| Resistor        | 750k        | 0603              | 2    | C23240   | Basic     |
+| Resistor        | 2M          | 0603              | 2    | C22976   | Basic     |
 
 
 Parts with * cant be purchased from LCSC. They need to be bought on aliexpress:
