@@ -5,9 +5,8 @@
 | Holyiot*        | 18010       | SMD               | 2    | -------- | --------- |
 | LDO Regulator   | AP2112K     | SOT-23-5          | 2    | C51118   | Extended  |
 | Li-Po Charger   | TP4054      | SOT-23-5          | 2    | C32574   | Basic     |
-| P-Mosfet        | AO3407      | SOT-23            | 2    | C306862  | Extended  |
+| P-Mosfet        | SI2301CDS   | SOT-23            | 2    | C10487   | Basic     |
 | USB-C           | 31-M-12     | SMD               | 2    | C165948  | Extended  |
-| Tact Switch     | K2-118      | SMD               | 2    | C318884  | Extended  |
 | Bat. Connector* | JST ZH      | THT, 1.5mm        | 2    | -------- | --------- |
 | SPDT Switch*    | MSK-12C02   | SMD, 6.7x2.6x1.2  | 2    | -------- | --------- |
 | LED             | Green Color | 0603              | 2    | C72043   | Basic     |
