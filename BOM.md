@@ -1,4 +1,4 @@
-### BOM
+## BOM
 
 | Name            | Value       | Package           | Qty  | LCSC #   | Inventory |
 | :-------------- | ----------: | :---------------- | ---: | :------- |:--------- |
@@ -12,7 +12,7 @@
 | LED             | Green Color | 0603              | 2    | C72043   | Basic     |
 | LED             | Blue Color  | 0603              | 2    | C72041   | Basic     |
 | Diode           | B5819W      | SOD-123           | 58   | C8598    | Basic     |
-| Capacitor       | 10uF        | 0402              | 4    | C23733   | Basic     |
+| Capacitor       | 10uF        | 0402              | 4    | C15525   | Basic     |
 | Resistor        | 1k          | 0402              | 4    | C11702   | Basic     |
 | Resistor        | 5.1k        | 0402              | 4    | C25905   | Basic     |
 | Resistor        | 10k         | 0402              | 2    | C17168   | Basic     |
